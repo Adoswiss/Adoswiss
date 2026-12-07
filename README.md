@@ -22,6 +22,10 @@ von der ersten Skizze über Echtzeit-3D bis zum sauberen Deployment. Persönlich
 </tr>
 </table>
 
+<p align="center">
+  <a href="https://adodesign.ch"><img src="https://readme-typing-svg.demolab.com?font=Manrope&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=900&amp;color=FA8039&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=50&amp;lines=Web-Entwickler+aus+Z%C3%BCrich;Ideen+%E2%86%92+Websites%2C+die+man+sich+merkt;Rust+%C2%B7+WebAssembly+%C2%B7+Echtzeit-3D;Ekado+WorkSuite+f%C3%BCr+Gastro+%26+KMU" alt="Web-Entwickler aus Zürich" /></a>
+</p>
+
 > *Gebaut von einem Team aus Mensch und KI – ich denke, plane und entscheide; Claude, Kimi und mein eigener
 > Agent Hermes helfen beim Schreiben, Prüfen und Automatisieren.*
 
@@ -188,6 +192,14 @@ Alle Projekte mit Beschreibung: **[adodesign.ch → Referenzen](https://adodesig
 ---
 
 ### 🐍 Meine GitHub-Aktivität
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Adoswiss&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FA8039&amp;fire=FA8039&amp;currStreakNum=FA8039&amp;sideNums=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;locale=de" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Adoswiss&amp;theme=default&amp;hide_border=true&amp;background=00000000&amp;ring=FA8039&amp;fire=FA8039&amp;currStreakNum=FA8039&amp;locale=de" />
+    <img src="https://streak-stats.demolab.com?user=Adoswiss&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FA8039&amp;fire=FA8039&amp;currStreakNum=FA8039&amp;sideNums=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;locale=de" alt="Meine GitHub-Serie" />
+  </picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adoswiss/Adoswiss/output/github-snake-dark.svg" />

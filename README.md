@@ -53,33 +53,92 @@ von der ersten Skizze über Echtzeit-3D bis zum sauberen Deployment. Persönlich
 
 ---
 
-### 🖼️ Ausgewählte Projekte
+### 🖼️ Meine Projekte (33)
+
+<sub>Klick auf ein Bild öffnet die Website.</sub>
+
+#### 🌐 Meine Websites & Marken
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://adodesign.ch"><img src="assets/projects/adodesign-ch.jpg" alt="ADODESIGN" /></a><br><b>ADODESIGN</b><br><sub>Meine Website · Next.js 16, Canvas-Lichtlinien</sub></td>
-<td width="33%" valign="top"><a href="https://ekado.ch"><img src="assets/projects/ekado.jpg" alt="Ekado WorkSuite" /></a><br><b>Ekado WorkSuite</b><br><sub>Gastro-Software · React, PHP, MySQL, KI</sub></td>
-<td width="33%" valign="top"><a href="https://ado-pi.vercel.app"><img src="assets/projects/ado-rust-v3.jpg" alt="ADODESIGN Rust V3" /></a><br><b>ADODESIGN Rust V3</b><br><sub>Komplett in Rust + WebAssembly</sub></td>
+<td width="25%" valign="top"><a href="https://adodesign.ch"><img src="assets/projects/adodesign-ch.jpg" width="170" alt="ADODESIGN" /></a><br><b><a href="https://adodesign.ch">ADODESIGN</a></b><br><sub>Meine Website · adodesign.ch</sub></td>
+<td width="25%" valign="top"><a href="https://www.superonline.ch"><img src="assets/projects/superonline-ch.jpg" width="170" alt="ADODESIGN Zürich" /></a><br><b><a href="https://www.superonline.ch">ADODESIGN Zürich</a></b><br><sub>Webdesign Zürich · superonline.ch</sub></td>
+<td width="25%" valign="top"><a href="https://ekado.ch"><img src="assets/projects/ekado.jpg" width="170" alt="Ekado WorkSuite" /></a><br><b><a href="https://ekado.ch">Ekado WorkSuite</a></b><br><sub>Software für Gastro & KMU</sub></td>
+<td width="25%" valign="top"><a href="https://ekadofirma.vercel.app"><img src="assets/projects/ekadofirma.jpg" width="170" alt="EKADO Firma" /></a><br><b><a href="https://ekadofirma.vercel.app">EKADO Firma</a></b><br><sub>Web, Software, Automation</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://rust-particle-portfolio.vercel.app"><img src="assets/projects/rust-particle.jpg" alt="Rust Particle Portfolio" /></a><br><b>Rust Particle Portfolio</b><br><sub>Partikel werden zu Überschriften · WebGL2</sub></td>
-<td valign="top"><a href="https://rust-cinematic-portfolio.vercel.app"><img src="assets/projects/rust-cinematic.jpg" alt="Rust Cinematic" /></a><br><b>Rust Cinematic</b><br><sub>Portfolio als Film in fünf Akten</sub></td>
-<td valign="top"><a href="https://cv-2-sigma.vercel.app"><img src="assets/projects/cv-2.jpg" alt="3D-Portfolio" /></a><br><b>3D-Portfolio</b><br><sub>Three.js + GSAP</sub></td>
+<td width="25%" valign="top"><a href="https://www.jes.ch"><img src="assets/projects/jes.jpg" width="170" alt="jes.ch" /></a><br><b><a href="https://www.jes.ch">jes.ch</a></b><br><sub>ADODESIGN Rust V3 · WebAssembly</sub></td>
+<td width="25%" valign="top"><a href="https://www.oonn.eu"><img src="assets/projects/oonn.jpg" width="170" alt="Xanadu" /></a><br><b><a href="https://www.oonn.eu">Xanadu</a></b><br><sub>Bring deine Idee · 3D-Reise</sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+#### 🦀 Rust, 3D & Portfolio-Experimente
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://adodesign.pages.dev"><img src="assets/projects/adodesign-pages.jpg" width="170" alt="ADODESIGN Rust" /></a><br><b><a href="https://adodesign.pages.dev">ADODESIGN Rust</a></b><br><sub>Neueste Rust-Version</sub></td>
+<td width="25%" valign="top"><a href="https://adonew-v2.vercel.app"><img src="assets/projects/adonew-v2.jpg" width="170" alt="ADODESIGN Rust V2" /></a><br><b><a href="https://adonew-v2.vercel.app">ADODESIGN Rust V2</a></b><br><sub>Eigene Rust-Engine · Lichtpartikel</sub></td>
+<td width="25%" valign="top"><a href="https://rust-cinematic-portfolio.vercel.app"><img src="assets/projects/rust-cinematic.jpg" width="170" alt="Rust Cinematic" /></a><br><b><a href="https://rust-cinematic-portfolio.vercel.app">Rust Cinematic</a></b><br><sub>Portfolio als Film in fünf Akten</sub></td>
+<td width="25%" valign="top"><a href="https://rust-particle-portfolio.vercel.app"><img src="assets/projects/rust-particle.jpg" width="170" alt="Rust Particle" /></a><br><b><a href="https://rust-particle-portfolio.vercel.app">Rust Particle</a></b><br><sub>Partikel werden zu Schrift</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://www.sazcar.ch"><img src="assets/projects/sazcar.jpg" alt="SAZCAR" /></a><br><b>SAZCAR GmbH</b><br><sub>Autogarage & Carrosserie</sub></td>
-<td valign="top"><a href="https://friseur-neon.vercel.app"><img src="assets/projects/idris.jpg" alt="Idris Coiffure" /></a><br><b>Idris Coiffure</b><br><sub>Coiffeur mit Online-Termin</sub></td>
-<td valign="top"><a href="https://fener-tema.vercel.app"><img src="assets/projects/fener.jpg" alt="Fener" /></a><br><b>Fener</b><br><sub>Restaurant mit Bosporus-Abend</sub></td>
+<td width="25%" valign="top"><a href="https://ado3d.vercel.app"><img src="assets/projects/ado3d.jpg" width="170" alt="ADO 3D" /></a><br><b><a href="https://ado3d.vercel.app">ADO 3D</a></b><br><sub>Mein erstes 3D-Portfolio</sub></td>
+<td width="25%" valign="top"><a href="https://cv-2-sigma.vercel.app"><img src="assets/projects/cv-2.jpg" width="170" alt="3D-Lebenslauf" /></a><br><b><a href="https://cv-2-sigma.vercel.app">3D-Lebenslauf</a></b><br><sub>Scrollen und eintauchen</sub></td>
+<td width="25%" valign="top"><a href="https://cv-1-five-omega.vercel.app"><img src="assets/projects/cv-1.jpg" width="170" alt="Lebenslauf Walk" /></a><br><b><a href="https://cv-1-five-omega.vercel.app">Lebenslauf Walk</a></b><br><sub>Ich baue digitale Erlebnisse</sub></td>
+<td width="25%" valign="top"><a href="https://ado-design.vercel.app"><img src="assets/projects/ado-design.jpg" width="170" alt="ADO Design" /></a><br><b><a href="https://ado-design.vercel.app">ADO Design</a></b><br><sub>Web-Entwickler · Zürich</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://adodesign.ai.studio"><img src="assets/projects/ado-ai-studio.jpg" alt="ADO AI Studio" /></a><br><b>ADO AI Studio</b><br><sub>1900+ Bausteine für Claude Code</sub></td>
-<td valign="top"><a href="https://localai-alpha.vercel.app"><img src="assets/projects/localai.jpg" alt="Evdeki Yapay Zeka" /></a><br><b>Evdeki Yapay Zeka</b><br><sub>KI lokal, ohne Abo</sub></td>
-<td valign="top"><a href="https://ado-robotlar.vercel.app"><img src="assets/projects/robotlar.jpg" alt="ADO Robotlar" /></a><br><b>ADO Robotlar</b><br><sub>Maskottchen in Three.js</sub></td>
+<td width="25%" valign="top"><a href="https://ado-firma.vercel.app"><img src="assets/projects/ado-firma.jpg" width="170" alt="ADO Firma" /></a><br><b><a href="https://ado-firma.vercel.app">ADO Firma</a></b><br><sub>Digitale Betriebsorganisation</sub></td>
+<td width="25%" valign="top"><a href="https://adofirma2.vercel.app"><img src="assets/projects/ado-firma-2.jpg" width="170" alt="ADO Firma 2" /></a><br><b><a href="https://adofirma2.vercel.app">ADO Firma 2</a></b><br><sub>Magazin-Layout · Ekado Design</sub></td>
+<td width="25%" valign="top"><a href="https://ado-robotlar.vercel.app"><img src="assets/projects/robotlar.jpg" width="170" alt="ADO Roboter" /></a><br><b><a href="https://ado-robotlar.vercel.app">ADO Roboter</a></b><br><sub>Animationen, Rust & Roboter</sub></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+#### 🏪 Kundenprojekte & Themen
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://www.sazcar.ch"><img src="assets/projects/sazcar.jpg" width="170" alt="SAZCAR GmbH" /></a><br><b><a href="https://www.sazcar.ch">SAZCAR GmbH</a></b><br><sub>Autogarage & Carrosserie</sub></td>
+<td width="25%" valign="top"><a href="https://www.falkentransport.ch/start.html"><img src="assets/projects/falken.jpg" width="170" alt="Falken Transport" /></a><br><b><a href="https://www.falkentransport.ch/start.html">Falken Transport</a></b><br><sub>Transporte, Lieferung & Montage</sub></td>
+<td width="25%" valign="top"><a href="https://friseur-neon.vercel.app"><img src="assets/projects/idris.jpg" width="170" alt="Idris Coiffure" /></a><br><b><a href="https://friseur-neon.vercel.app">Idris Coiffure</a></b><br><sub>Coiffeur mit Online-Termin</sub></td>
+<td width="25%" valign="top"><a href="https://fener-tema.vercel.app"><img src="assets/projects/fener.jpg" width="170" alt="Fener" /></a><br><b><a href="https://fener-tema.vercel.app">Fener</a></b><br><sub>Restaurant mit Bosporus-Blick</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://erenaydin.vercel.app"><img src="assets/projects/eren.jpg" alt="Eren Aydin" /></a><br><b>Eren Aydin</b><br><sub>Bewerbungsportfolio · DE/TR/EN</sub></td>
-<td valign="top"><a href="https://reyhan-kz86.onrender.com"><img src="assets/projects/ado-vid.jpg" alt="Ado-Vid Studio" /></a><br><b>Ado-Vid Studio</b><br><sub>9:16-Videos im Browser</sub></td>
-<td valign="top"></td>
+<td width="25%" valign="top"><a href="https://hotelverwaltungspanel.vercel.app"><img src="assets/projects/hotelverwaltung.jpg" width="170" alt="Hotel-Verwaltung" /></a><br><b><a href="https://hotelverwaltungspanel.vercel.app">Hotel-Verwaltung</a></b><br><sub>Hotel-Portal · Demo</sub></td>
+<td width="25%" valign="top"><a href="https://paneltemplates.vercel.app"><img src="assets/projects/paneltemplates.jpg" width="170" alt="Panel-Vorlagen" /></a><br><b><a href="https://paneltemplates.vercel.app">Panel-Vorlagen</a></b><br><sub>Dashboard-Vorlage</sub></td>
+<td width="25%" valign="top"><a href="https://mobilwerbung.vercel.app"><img src="assets/projects/mobilwerbung.jpg" width="170" alt="AdoMobil" /></a><br><b><a href="https://mobilwerbung.vercel.app">AdoMobil</a></b><br><sub>Handy-Angebote · Kampagne</sub></td>
+<td width="25%" valign="top"><a href="https://mobilwerbung2.vercel.app"><img src="assets/projects/mobilwerbung2.jpg" width="170" alt="AdoTel" /></a><br><b><a href="https://mobilwerbung2.vercel.app">AdoTel</a></b><br><sub>Handy-Angebote · Kampagne 2</sub></td>
+</tr>
+</table>
+
+#### 🤖 KI & Werkzeuge
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://adodesign.ai.studio"><img src="assets/projects/ado-ai-studio.jpg" width="170" alt="ADO AI Studio" /></a><br><b><a href="https://adodesign.ai.studio">ADO AI Studio</a></b><br><sub>Bausteine für Claude Code</sub></td>
+<td width="25%" valign="top"><a href="https://localai-alpha.vercel.app"><img src="assets/projects/localai.jpg" width="170" alt="Evdeki Yapay Zeka" /></a><br><b><a href="https://localai-alpha.vercel.app">Evdeki Yapay Zeka</a></b><br><sub>KI lokal, ohne Abo</sub></td>
+<td width="25%" valign="top"><a href="https://vokabel-phi.vercel.app"><img src="assets/projects/vokabel.jpg" width="170" alt="Vokabeltrainer" /></a><br><b><a href="https://vokabel-phi.vercel.app">Vokabeltrainer</a></b><br><sub>Foto machen, Wörter lernen</sub></td>
+<td width="25%" valign="top"><a href="https://reyhan-kz86.onrender.com"><img src="assets/projects/reyhan.jpg" width="170" alt="Ado-Vid Studio" /></a><br><b><a href="https://reyhan-kz86.onrender.com">Ado-Vid Studio</a></b><br><sub>9:16-Videos im Browser</sub></td>
+</tr>
+<tr>
+<td width="25%" valign="top"><a href="https://ado-pano.vercel.app"><img src="assets/projects/ado-pano.jpg" width="170" alt="ADO Pano" /></a><br><b><a href="https://ado-pano.vercel.app">ADO Pano</a></b><br><sub>Persönliches Dashboard · privat</sub></td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
+</tr>
+</table>
+
+#### 🎓 Für Eren
+
+<table>
+<tr>
+<td width="25%" valign="top"><a href="https://erenaydin.vercel.app"><img src="assets/projects/eren.jpg" width="170" alt="Eren Aydin" /></a><br><b><a href="https://erenaydin.vercel.app">Eren Aydin</a></b><br><sub>Lebenslauf · DE/TR/EN</sub></td>
+<td width="25%" valign="top"><a href="https://erenworks.vercel.app"><img src="assets/projects/erenworks.jpg" width="170" alt="Eren Works" /></a><br><b><a href="https://erenworks.vercel.app">Eren Works</a></b><br><sub>Erster Lebenslauf</sub></td>
+<td width="25%" valign="top"><a href="https://superonline.vercel.app"><img src="assets/projects/eren-kurzbefehle.jpg" width="170" alt="Eren Kurzbefehle" /></a><br><b><a href="https://superonline.vercel.app">Eren Kurzbefehle</a></b><br><sub>Lebenslauf im iPhone-Stil</sub></td>
+<td width="25%"></td>
 </tr>
 </table>
 
@@ -125,6 +184,16 @@ Alle Projekte mit Beschreibung: **[adodesign.ch → Referenzen](https://adodesig
 ![Hostpoint](https://img.shields.io/badge/Hostpoint-E2001A?style=flat-square&logoColor=white)
 ![Hostinger VPS](https://img.shields.io/badge/Hostinger_VPS-673DE6?style=flat-square&logo=hostinger&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+### 🐍 Meine GitHub-Aktivität
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adoswiss/Adoswiss/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adoswiss/Adoswiss/output/github-snake.svg" />
+  <img alt="Schlange frisst meine GitHub-Beiträge" src="https://raw.githubusercontent.com/Adoswiss/Adoswiss/output/github-snake.svg" />
+</picture>
 
 ---
 
